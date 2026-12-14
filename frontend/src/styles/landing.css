@@ -1,0 +1,468 @@
+/* Landing page styles: the original NextGen_Landing_Page.html CSS, scoped under .ng so it cannot leak into the admin UI. */
+.ng {
+  --green:#213b32;
+  --lime:#d4e698;
+  --cream:#f6f5ed;
+  --ink:#25352e;
+  --muted:#647067;
+}
+.ng {
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:16px/1.65 Arial,sans-serif;
+}
+.ng a {
+  color:inherit;
+}
+.ng header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px 6%;
+  border-bottom:1px solid #d9ddd2;
+  background:var(--cream);
+  position:sticky;
+  top:0;
+  z-index:9;
+}
+.ng .brand {
+  text-decoration:none;
+  font-size:28px;
+  font-weight:800;
+  letter-spacing:-1.5px;
+}
+.ng .brand span {
+  color:#74914b;
+}
+.ng .brand small {
+  display:block;
+  font-size:9px;
+  letter-spacing:1.8px;
+  font-weight:500;
+  margin-top:-7px;
+}
+.ng nav {
+  display:flex;
+  gap:28px;
+  align-items:center;
+}
+.ng nav a {
+  text-decoration:none;
+  font-size:13px;
+}
+.ng .button {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  border:0;
+  background:var(--green);
+  color:white;
+  padding:15px 23px;
+  border-radius:4px;
+  text-decoration:none;
+  font:600 14px Arial;
+  cursor:pointer;
+}
+.ng .button.light {
+  background:var(--lime);
+  color:var(--green);
+}
+.ng .wrap {
+  max-width:1200px;
+  margin:auto;
+  padding:0 6%;
+}
+.ng .hero {
+  display:grid;
+  grid-template-columns:1.25fr 1fr;
+  gap:7%;
+  align-items:center;
+  padding-top:75px;
+  padding-bottom:75px;
+}
+.ng .eyebrow {
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#607349;
+}
+.ng h1, .ng h2, .ng h3, .ng p {
+  margin-top:0;
+}
+.ng h1 {
+  font:normal clamp(46px,5.4vw,76px)/1.06 Georgia,serif;
+  letter-spacing:-2.3px;
+  margin:22px 0;
+}
+.ng h1 em {
+  color:#7b8e51;
+  font-weight:normal;
+}
+.ng h2 {
+  font:normal clamp(32px,3.4vw,47px)/1.16 Georgia,serif;
+  letter-spacing:-1px;
+  margin:15px 0 22px;
+}
+.ng h3 {
+  font-size:19px;
+  line-height:1.3;
+}
+.ng .intro {
+  color:var(--muted);
+  max-width:490px;
+  font-size:17px;
+}
+.ng .hero .button {
+  margin-top:12px;
+}
+.ng .micro {
+  font-size:12px;
+  color:var(--muted);
+  margin-top:15px;
+}
+.ng .visual {
+  background:var(--green);
+  color:var(--cream);
+  border-radius:130px 130px 8px 8px;
+  padding:48px 30px 30px;
+  position:relative;
+}
+.ng .visual:before {
+  content:'THE NEXTGEN SHIFT';
+  display:block;
+  text-align:center;
+  letter-spacing:3px;
+  font-size:10px;
+  color:var(--lime);
+  margin:4px 0 35px;
+}
+.ng .flow {
+  border:1px solid #648075;
+  padding:21px;
+  border-radius:5px;
+  margin-bottom:12px;
+}
+.ng .flow small {
+  font-size:10px;
+  letter-spacing:1.5px;
+  color:#b8c6b9;
+}
+.ng .flow strong {
+  font:26px Georgia;
+  display:block;
+  margin:9px 0;
+}
+.ng .flow p {
+  font-size:12px;
+  margin:0;
+  color:#c3cfc6;
+}
+.ng .flow.to {
+  background:var(--lime);
+  color:var(--green);
+  border:0;
+}
+.ng .flow.to small, .ng .flow.to p {
+  color:#4f633b;
+}
+.ng .arrow {
+  text-align:center;
+  color:var(--lime);
+  font-size:28px;
+  line-height:1;
+  margin:14px;
+}
+.ng .pillars {
+  display:flex;
+  justify-content:space-between;
+  font-size:10px;
+  padding-top:16px;
+  color:#d8e0d5;
+}
+.ng .strip {
+  border-top:1px solid #d6dbce;
+  border-bottom:1px solid #d6dbce;
+  padding:22px 6%;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  font-size:12px;
+}
+.ng .strip b {
+  font-size:15px;
+}
+.ng .section {
+  padding-top:85px;
+  padding-bottom:85px;
+}
+.ng .heading {
+  display:flex;
+  justify-content:space-between;
+  gap:50px;
+  align-items:end;
+  margin-bottom:28px;
+}
+.ng .heading h2 {
+  max-width:580px;
+  margin-bottom:0;
+}
+.ng .heading p {
+  max-width:310px;
+  color:var(--muted);
+  font-size:14px;
+  margin:0;
+}
+.ng .pain {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-top:1px solid #cdd4c5;
+}
+.ng .pain article {
+  padding:30px 25px 15px 0;
+}
+.ng .num {
+  font-size:11px;
+  color:#778659;
+  display:block;
+  margin-bottom:18px;
+}
+.ng .pain p, .ng .service p {
+  font-size:14px;
+  color:var(--muted);
+}
+.ng .dark {
+  background:var(--green);
+  color:var(--cream);
+}
+.ng .dark .eyebrow {
+  color:var(--lime);
+}
+.ng .scale {
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  margin-top:40px;
+  border-top:1px solid #617469;
+}
+.ng .scale article {
+  padding:25px 20px 0 0;
+}
+.ng .letter {
+  font:56px Georgia;
+  color:var(--lime);
+}
+.ng .scale h3 {
+  font-size:16px;
+  margin:10px 0;
+}
+.ng .scale p {
+  font-size:13px;
+  color:#c1cdc2;
+}
+.ng .services {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:0 45px;
+}
+.ng .service {
+  border-top:1px solid #cdd4c5;
+  padding:26px 0;
+  display:grid;
+  grid-template-columns:35px 1fr;
+}
+.ng .service h3 {
+  margin-bottom:10px;
+}
+.ng .service p {
+  margin-bottom:0;
+}
+.ng .process {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  margin-top:35px;
+}
+.ng .process b {
+  display:block;
+  font-size:12px;
+  color:#8da065;
+  margin-bottom:12px;
+}
+.ng .process p {
+  font-size:14px;
+  color:var(--muted);
+}
+.ng .founder {
+  background:#e9ecdf;
+  display:grid;
+  grid-template-columns:1fr 1.5fr;
+  gap:50px;
+  padding:40px;
+  border-radius:6px;
+}
+.ng .monogram {
+  font:80px Georgia;
+  color:#859568;
+  border-bottom:1px solid #bac3ac;
+  margin-bottom:20px;
+}
+.ng .founder h3 {
+  font:28px Georgia;
+  margin-bottom:4px;
+}
+.ng .founder p {
+  font-size:14px;
+}
+.ng .tags {
+  font-size:11px;
+  color:#58674e;
+}
+.ng .contact {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+}
+.ng .contact p {
+  color:#c5d0c5;
+}
+.ng .contact h2 {
+  font-size:48px;
+}
+.ng .contact label {
+  display:block;
+  font-size:12px;
+  margin-bottom:6px;
+}
+.ng .contact input, .ng .contact select, .ng .contact textarea {
+  width:100%;
+  padding:13px;
+  border:1px solid #718477;
+  border-radius:3px;
+  background:#2e483d;
+  color:white;
+  font:14px Arial;
+  margin-bottom:17px;
+}
+.ng .contact input::placeholder, .ng .contact textarea::placeholder {
+  color:#bfc9c1;
+}
+.ng .contact textarea {
+  resize:vertical;
+  min-height:90px;
+}
+.ng .contact .micro {
+  font-size:11px;
+}
+.ng .contact .button {
+  width:100%;
+}
+.ng footer {
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  padding:25px 6%;
+  font-size:11px;
+  color:var(--muted);
+}
+.ng .status {
+  font-size:12px;
+  min-height:20px;
+}
+.ng a:focus-visible, .ng button:focus-visible, .ng input:focus-visible, .ng select:focus-visible, .ng textarea:focus-visible {
+  outline:3px solid #98ba54;
+  outline-offset:4px;
+}
+@media(max-width:750px) {
+  .ng header {
+    padding:16px 6%;
+  }
+  .ng nav a:not(.button) {
+    display:none;
+  }
+  .ng nav .button {
+    padding:11px 14px;
+    font-size:12px;
+  }
+  .ng .hero {
+    grid-template-columns:1fr;
+    padding-top:42px;
+    gap:35px;
+    padding-bottom:40px;
+  }
+  .ng h1 {
+    font-size:49px;
+  }
+  .ng .visual {
+    border-radius:85px 85px 6px 6px;
+    max-width:460px;
+    width:100%;
+    margin:auto;
+  }
+  .ng .strip {
+    flex-direction:column;
+    gap:5px;
+  }
+  .ng .section {
+    padding-top:55px;
+    padding-bottom:55px;
+  }
+  .ng .heading {
+    display:block;
+  }
+  .ng .heading p {
+    margin-top:20px;
+  }
+  .ng .pain, .ng .process, .ng .services, .ng .founder, .ng .contact {
+    grid-template-columns:1fr;
+  }
+  .ng .pain article {
+    border-bottom:1px solid #d6dbce;
+    padding-bottom:10px;
+  }
+  .ng .scale {
+    grid-template-columns:1fr;
+  }
+  .ng .scale article {
+    display:grid;
+    grid-template-columns:60px 1fr;
+    gap:15px;
+    border-bottom:1px solid #617469;
+    padding:16px 0;
+  }
+  .ng .scale h3 {
+    margin-top:5px;
+  }
+  .ng .scale p {
+    margin-bottom:7px;
+  }
+  .ng .letter {
+    grid-row:span 2;
+  }
+  .ng .founder {
+    padding:27px;
+    gap:20px;
+  }
+  .ng .monogram {
+    font-size:55px;
+  }
+  .ng .contact {
+    gap:25px;
+  }
+  .ng .contact h2 {
+    font-size:39px;
+  }
+  .ng footer {
+    flex-direction:column;
+    gap:5px;
+  }
+  .ng .process {
+    gap:12px;
+  }
+}
+
+/* Submission feedback (only additions to the original stylesheet) */
+.ng .status.error { color: #ffd3c9; }
+.ng .status a { color: var(--lime); font-weight: 600; }
+.ng .button:disabled { opacity: .65; cursor: not-allowed; }
